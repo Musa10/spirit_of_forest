@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root { height: 100%; }
+
+body {
+  font-family: 'Tajawal', system-ui, sans-serif;
+  background:
+    linear-gradient(rgba(3, 12, 8, 0.88), rgba(3, 12, 8, 0.94)),
+    radial-gradient(ellipse at 50% 0%, rgba(212, 160, 23, 0.1) 0%, transparent 55%),
+    radial-gradient(ellipse at 80% 100%, rgba(13, 31, 23, 0.68) 0%, transparent 50%),
+    url('/spirit-background.png') center / cover fixed no-repeat,
+    #07120c;
+  color: #f5e6a8;
+  min-height: 100vh;
+}
+
+::selection { background: #d4a017; color: #07120c; }
